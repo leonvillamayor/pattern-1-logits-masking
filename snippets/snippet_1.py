@@ -1,0 +1,1 @@
+logits[disallowed_token_ids] = float("-inf")

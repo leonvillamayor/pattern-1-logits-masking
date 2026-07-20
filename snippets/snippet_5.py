@@ -1,0 +1,1 @@
+scores.masked_fill_(mask, float("-inf"))
